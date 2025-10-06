@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.HIGH_SAMPLING_RATE_SENSORS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+
+    <application
+        android:name="com.myspps.stepcounter.MyApplication"
+        android:icon="@drawable/icon"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/icon"
+        android:largeHeap="true"
+        android:requestLegacyExternalStorage="true"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <meta-data
+            android:name="com.google.android.gms.ads.AD_MANAGER_APP"
+            android:value="true" />
+        <uses-library
+            android:name="org.apache.http.legacy"
+            android:required="false" />
+        <activity
+            android:name="com.myspps.stepcounter.activity.SplashScreen"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="com.myspps.stepcounter.activity.PermissionGrant_Activity"
+            android:exported="true" />
+
+        <activity
+            android:name="com.myspps.stepcounter.activity.TapToStartActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.myspps.stepcounter.activity.Privacy_Policy_activity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.myspps.stepcounter.activity.ExitActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.myspps.stepcounter.activity.MainActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.myspps.stepcounter.activity.Settings"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.myspps.stepcounter.activity.Chart_Step_Activity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.myspps.stepcounter.activity.Chart_Calorie_Activity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.myspps.stepcounter.activity.BMI_Calculator_Activity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.myspps.stepcounter.activity.History_Activity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.myspps.stepcounter.activity.Set_Profile_Activity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.myspps.stepcounter.activity.Set_Goal_Activity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.myspps.stepcounter.activity.MapsActivity"
+            android:screenOrientation="portrait" />
+        <activity android:name="com.myspps.stepcounter.simplecropimage.CropImage" android:screenOrientation="portrait"/>
+
+        <receiver
+            android:name="com.myspps.stepcounter.MyWidgetProvider"
+            android:exported="false"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info" />
+        </receiver>
+
+        <meta-data android:name="com.google.android.geo.API_KEY" android:value="@string/google_maps_api"/>
+        <service android:name="com.myspps.stepcounter.StepService" />
+
+
+    </application>
+
+</manifest>

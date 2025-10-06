@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp">
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:weightSum="1">
+
+        <LinearLayout
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="0.38">
+
+            <ImageView
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_marginBottom="5dp"
+                android:src="@drawable/history_icon" />
+
+            <TextView
+                android:textSize="12sp"
+                android:textColor="#000000"
+                android:id="@+id/Date"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Medium Text" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="0.31">
+
+            <TextView
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#00bfbb"
+                android:id="@+id/txtstep"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="7dp"
+                android:text="Steps : " />
+
+            <TextView
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#ff7e7e"
+                android:id="@+id/txtdis"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="7dp"
+                android:text="Distance : " />
+
+            <TextView
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#ffb347"
+                android:id="@+id/txtcalorie"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="7dp"
+                android:text="Burned Calories : " />
+        </LinearLayout>
+
+        <LinearLayout
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="0.3">
+
+            <TextView
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#000000"
+                android:id="@+id/stepsCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="7dp"
+                android:text="Medium Text" />
+
+            <TextView
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#000000"
+                android:id="@+id/distence"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="7dp"
+                android:text="Medium Text" />
+
+            <TextView
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#000000"
+                android:id="@+id/Calore"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="7dp"
+                android:text="Medium Text" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
